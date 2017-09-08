@@ -46,8 +46,8 @@ recommended to read what is referenced there.
 
 ### Training steps
 
-- [Step 1](4.4/step1)
-- [Step 2](4.4/step2)
+- [Step 1](4.4-step1)
+- [Step 2](4.4-step2)
 
 ### Tryton theory
 
