@@ -44,10 +44,29 @@ understand where you went wrong. There will sometimes be references to the
 [Tryton documentation](http://doc.tryton.org), in which case it is highly
 recommended to read what is referenced there.
 
+Standard step order:
+- Update to **stepX** git branch
+- Read the step contents, writing code in your working folder as required
+- Compare against the **stepX_completed** git branch, and check for
+    differences. If there are any, analyze them by replaying the step contents
+    until you find it
+- Do you homework. The solution will be available in **stepX_homework**, with
+    an explanation on the answer and rationale behind decisions in the
+    referenced wiki page
+- Go to next step
+
+*Note: you may do "more" in your homework if you feel like it. At least check
+that you can update your module (and view / test your changes once you went
+through the UI steps of the module). However, when starting a new step, it is
+recommanded to start from a fresh checkout of the associated git branch. This
+means losing what you wrote that was not asked for in the homework*
+
 ### Training steps
 
 - [Step 1](4.4-step1)
 - [Step 2](4.4-step2)
+- [Step 3](4.4-step3)
+- [Step 4](4.4-step4)
 
 ### Tryton theory
 
