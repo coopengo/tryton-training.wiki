@@ -63,10 +63,10 @@ means losing what you wrote that was not asked for in the homework*
 
 ### Training steps
 
-- [Step 1](4.4-step1)
-- [Step 2](4.4-step2)
-- [Step 3](4.4-step3)
-- [Step 4](4.4-step4)
+- [Step 1 - Module overview](4.4-step1)
+- [Step 2 - Link models together](4.4-step2)
+- [Step 3 - Adding data to fields](4.4-step3)
+- [Step 4 - User Interface](4.4-step4)
 
 ### Tryton theory
 
