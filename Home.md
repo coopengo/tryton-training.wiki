@@ -68,6 +68,7 @@ means losing what you wrote that was not asked for in the homework*
 - [Step 3 - Adding data to fields](4.4-step3)
 - [Step 4 - User Interface](4.4-step4)
 - [Step 5 - Function fields](4.4-step5)
+- [Step 6 - Domains and states](4.4-step6)
 
 ### Tryton theory
 
