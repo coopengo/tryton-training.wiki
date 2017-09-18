@@ -1,4 +1,4 @@
-## Tryton framework training
+## Tryton framework training (4.4)
 
 This repository aims to give you a basic understanding of the
 [tryton](https://www.tryton.org/) framework.  After completing this training,
@@ -15,6 +15,8 @@ Using this module requires a basic [git](https://git-scm.com/) understanding.
 If you are not familiar with, you should start with training on git,
 [here](https://try.github.io) or
 [here](https://www.codecademy.com/fr/learn/learn-git).
+If you just want the minimum, you can use this [cheat sheet](git-cheat-sheet)
+to find your way around.
 
 Also, tryton uses a database server (usually
 [PostgreSQL](https://www.postgresql.org/)) and requires that you know your way
@@ -62,6 +64,8 @@ recommanded to start from a fresh checkout of the associated git branch. This
 means losing what you wrote that was not asked for in the homework*
 
 ### Training steps
+
+The training is written for the **4.4** version of tryton.
 
 - [Step 1 - Module overview](4.4-step1)
 - [Step 2 - Link models together](4.4-step2)
