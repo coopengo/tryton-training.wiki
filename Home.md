@@ -73,6 +73,8 @@ The training is written for the **4.4** version of tryton.
 - [Step 4 - User Interface](4.4-step4)
 - [Step 5 - Function fields](4.4-step5)
 - [Step 6 - Domains and states](4.4-step6)
+- [Step 7 - Advanced dynamicity](4.4-step7)
+- [Step 8 - Wizards](4.4-step8)
 
 ### Tryton theory
 
