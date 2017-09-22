@@ -75,6 +75,8 @@ The training is written for the **4.4** version of tryton.
 - [Step 6 - Domains and states](4.4-step6)
 - [Step 7 - Advanced dynamicity](4.4-step7)
 - [Step 8 - Wizards](4.4-step8)
+- [Step 9 - One last thing](4.4-step9)
+- [Step 8 - Overriding a module](4.4-step10)
 
 ### Tryton theory
 
