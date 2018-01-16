@@ -27,3 +27,8 @@ git reset --hard <file_name>
 ``` bash
 git reset --hard HEAD && git clean -d -f
 ```
+
+### Mark files for future add (enables diffing a newly created file)
+``` bash
+git add --intent-to-add modules/*
+```
