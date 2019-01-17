@@ -70,9 +70,3 @@ means losing what you wrote that was not asked for in the homework*
 The training steps depends on the version of tryton.
 
 [Latest version (4.4)](4.4-Home)
-
-### Tryton theory
-
-For a pure theory on trytond's behavior, quirks, and all, a full article is
-available [here](theory/Home). It is not recommended to read it at first, but
-will be helpful to better understand some more advanced features later on.
