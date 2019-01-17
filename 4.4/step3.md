@@ -1,6 +1,6 @@
 # Step 3 - Adding fields
 
-We now have s [basic structure](4.4-step1) and [relations](4.4-step2) in that
+We now have s [basic structure](4.4/step1) and [relations](4.4-step2) in that
 structure. You may update on the ``step3`` to get a clean version:
 ``` bash
 git checkout 4.4/step3
@@ -343,10 +343,10 @@ Here are the fields that you should add:
 - An identifier on an exemplary
 
 You can compare your code with that of the ``step3_homework`` branch for
-differences. You can then read [here](4.4-step3-correction) about what you
+differences. You can then read [here](4.4/step3-correction) about what you
 should have done, and why.
 
 ## What's next
 
 Our model is now fully-fledged, we will now add a way to create some data in
-the database through the [user interface](4.4-step4).
+the database through the [user interface](4.4/step4).

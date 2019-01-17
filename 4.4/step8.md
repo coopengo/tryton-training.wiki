@@ -40,7 +40,7 @@ Do not focus on the details of the ``from trytond.wizard`` imports. Just note
 that all wizard-related imports are from ``trytond.wizard``.
 
 For now, it looks very much the same than simple model creations, as already
-seen in [step 1](4.4-step1). You will notice that
+seen in [step 1](4.4/step1). You will notice that
 ``CreateExemplariesParameters`` only inherits from ``ModelView`` and not
 ``ModelSQL``.
 
@@ -103,7 +103,7 @@ simple form view declaration. Let's focus on the wizard part above.
 </record>
 ```
 The ``ir.action.wizard`` model may remind you of the ``ir.action.act_window``
-we created in [step 4](4.4-step4). As we mentionned at that time, there are
+we created in [step 4](4.4/step4). As we mentionned at that time, there are
 different action types in tryton, and ``ir.action.wizard`` is another one. It
 has two fields, ``name`` which will be used to show it to the user, and
 ``wiz_name`` which is the ``__name__`` of the wizard to which this action is
@@ -138,7 +138,7 @@ in the right-click menu). Its parameters are:
     before
 
 Create a skeleton for the ``view/create_exemplaries_parameters_form.xml`` file
-as we did in [step 1](4.4-step1):
+as we did in [step 1](4.4/step1):
 ``` xml
 <?xml version="1.0"?>
 <form>
@@ -354,7 +354,7 @@ def default_parameters(self, name):
 The ``__setup__`` is similar to what we already saw, let's focus on the
 ``default_parameters`` method.
 
-The same that [standard default methods](4.4-step7) are defined, defaults on
+The same that [standard default methods](4.4/step7) are defined, defaults on
 states are managed by creating methods named appropriately
 ``default_<state_name>``. Contrary to model defaults, default methods for
 transitions are instance methods. ``self`` contains the current wizard
@@ -367,7 +367,7 @@ called from a book:
 if Transaction().context.get('active_model', '') != 'library.book':
     self.raise_user_error('invalid_model')
 ```
-We already saw the ``Transaction`` object [earlier](4.4-step5) when we used it
+We already saw the ``Transaction`` object [earlier](4.4/step5) when we used it
 to get a cursor on the database. Here we use it for something completely
 different: acessing the ``context``
 
@@ -588,7 +588,7 @@ in this step (first defining the structure, then writing the code, state by
 state). The correction will focus on the python code, we will assume that the
 ``__init__.py``, ``wizard.xml`` and associated views will be properly handled.
 
-The [correction](4.4-step8-correction) will be written the same way, so you can
+The [correction](4.4/step8-correction) will be written the same way, so you can
 safely go check it as you are working to check your progress, or if you are
 stuck. Actually you should, writing a wizard is no easy stuff, so do not
 hesitate. Try to do as much as you can alone, then go ahead with the
@@ -600,5 +600,5 @@ Once you are done, you can compare your code with that of the
 ## What's next
 
 You now know (almost) everything you may need to write a module. The next step
-will focus on [small but useful features](4.4-step9) of tryton that you will
+will focus on [small but useful features](4.4/step9) of tryton that you will
 often help with the user experience.
