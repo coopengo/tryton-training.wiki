@@ -73,4 +73,4 @@ The training steps depends on the version of tryton.
 
 Previous versions:
 
-[4.4](4.4-Home.md)
+[4.4](4.4-Home)
