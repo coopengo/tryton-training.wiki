@@ -69,4 +69,8 @@ means losing what you wrote that was not asked for in the homework*
 
 The training steps depends on the version of tryton.
 
-[Latest version (4.4)](4.4-Home)
+[Latest version (5.0)](5.0-Home)
+
+Previous versions:
+
+[4.4](4.4-Home.md)
