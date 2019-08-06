@@ -33,7 +33,7 @@ master all its subtleties.
 
 When starting your training, you will need to:
 - Install a tryton development environment
-- Clone the training repository alongside it
+- Clone the training repository in it
 - Create a database to work on
 
 The guideline of the module is to show you how a library management module
