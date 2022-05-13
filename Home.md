@@ -45,7 +45,7 @@ For each step, you will write code following the supplied instructions. When
 completing the step, you will be able to compare your code against a reference
 implementation, which should allow you to analyze the differences and hopefully
 understand where you went wrong. There will sometimes be references to the
-[Tryton documentation](http://doc.tryton.org), in which case it is highly
+[Tryton documentation](http://docs.tryton.org), in which case it is highly
 recommended to read what is referenced there.
 
 Standard step order:
